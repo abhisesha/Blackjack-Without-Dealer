@@ -1,0 +1,57 @@
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.share-tech-regular {
+  font-family: "Share Tech", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-image: url("https://image.api.playstation.com/vulcan/ap/rnd/202210/0814/TWpOjSegV0eb0lJNiG99iQJc.png");
+    text-align: center;
+}
+
+.title_bj{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Bebas Neue" , sans-serif;
+}
+#img1 , #img2{
+    width: 90px;
+    height: 90px;
+    padding: 0px 30px;
+}
+
+#title_txt{
+    font-size: 90px;
+    text-shadow: 3px 3px 0px black;
+    color: #E6AF2E;
+    font-weight: bold;
+}
+
+.txt{
+    font-size: 20px;
+    font-family: "Share Tech" , sans-serif;
+    color: aliceblue;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 3px 3px 0px black;
+}
+
+#start_btn , #new_btn {
+    width: 300px;
+    height: 100px;
+    font-size: 40px;
+    font-family: "Bebas Neue" , sans-serif;
+    text-transform: uppercase;
+    border: 4px rgb(255, 255, 255) groove;
+    border-radius: 25px;
+    background-color: #E6AF2E;
+    text-shadow: 3px 3px 10px white;
+    margin: 8px 8px;
+}
